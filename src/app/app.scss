@@ -1,0 +1,106 @@
+//.form-gap{
+//  display: flex;
+//  flex-direction: row;
+//  gap: 16px;
+//  justify-content: center;
+//}
+//
+//
+//.button-gap{
+//  display: flex;
+//  flex-direction: row;
+//  gap: 16px;
+//  justify-content: center;
+//
+//}
+//
+//.input{
+//  border-radius: 4px;
+//  height: 48px;
+//}
+//
+//::placeholder {
+//  padding-left: 12px;
+//  color: #888;
+//  font-style: italic;
+//  opacity: 1; /* Required for Firefox */
+//  height: 48px;
+//}
+//
+
+.container {
+  padding: 24px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.main-card {
+  padding: 20px;
+  border-radius: 14px;
+}
+
+mat-card-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.form-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.button-container {
+  margin-top: 24px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+button {
+  min-width: 120px;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.form-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+/* Reduce field height */
+::ng-deep .mat-mdc-text-field-wrapper {
+  height: 48px !important;
+}
+
+::ng-deep .mat-mdc-form-field-flex {
+  height: 48px !important;
+  align-items: center !important;
+}
+
+/* Reduce input text size */
+::ng-deep input.mat-mdc-input-element {
+  font-size: 14px;
+}
+
+/* Reduce label size */
+::ng-deep .mdc-floating-label {
+  font-size: 14px !important;
+}
